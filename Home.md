@@ -1,1 +1,1 @@
-Welcome to the B-l-m-Sonu-Html wiki!
+Welcome to the Bolum Sonu-Html wiki!
