@@ -1,0 +1,13 @@
+Ödev Ana sayfası
+
+<ul>
+                <li>
+                    <a href="about-us.html">Hakkımızda</a>
+                </li>
+                <li>
+                    <a href="index.html">Anasayfa</a>
+                </li>
+                <li>
+                    <a href="contact.html">İletişim</a>
+                </li>
+            </ul>
